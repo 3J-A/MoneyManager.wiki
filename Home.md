@@ -38,10 +38,23 @@ Landing page that provides a brief introduction to MoneyManager. Users can log i
 
 ### User Home Page
 
+<p align="center">
+ <img width="75%" alt="user-home-page" src="https://github.com/3J-A/MoneyManager/assets/122703805/c2c2c185-cb92-49f7-ab16-8c0edf88f45d">
+</p>
+
 ### Budget Page
+
+<p align="center">
+ <img width="75%" alt="budget-page" src="https://github.com/3J-A/MoneyManager/assets/122703805/0a23b4ef-d34b-4fdd-981e-323b717eb85a">
+</p>
 
 ### Expenses Page
 
+<p align="center">
+ <img width="75%" alt="expenses-page" src="https://github.com/3J-A/MoneyManager/assets/122703805/c7f227ec-e679-475a-b0f1-84b18c32e99c">
+</p>
+
 ### Security Settings Page
-
-
+<p align="center">
+ <img width="75%" alt="security-settings-page" src="https://github.com/3J-A/MoneyManager/assets/122703805/1d8844ab-c386-4e58-bdd6-e9fe26eb4ae0">
+</p>
