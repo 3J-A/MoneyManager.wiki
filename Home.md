@@ -1,6 +1,4 @@
-# MoneyManager
-
-## Home
+## MoneyManager
 
 <img width="1440" alt="MoneyManager" src="https://github.com/3J-A/MoneyManager/assets/122703805/ffd1ac1e-399c-4c0e-9aaa-9ac9da7045bb">
 
