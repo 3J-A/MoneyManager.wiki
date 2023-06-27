@@ -85,3 +85,11 @@ A security settings page where users can change their password or enable/disable
 <p align="center">
  <img width="75%" alt="security-settings-page" src="https://github.com/3J-A/MoneyManager/assets/122703805/1d8844ab-c386-4e58-bdd6-e9fe26eb4ae0">
 </p>
+
+## Security Recommendations
+
+Here are some security recommendations to keep your data safe:
+
+- <strong>Use a strong password.</strong> Use a password that is at least eight characters, including upper and lowercase letters and at least one number. Avoid using single words followed by numbers or special characters (e.g. Password123!). Avoid including your personal information such as your name or birthday.
+
+- <strong>Use two-factor authentication (2FA).</strong> Two-factor authentication adds another layer of protection in addition to your password. To enable 2FA, go to the [User Home page](#user-home-page) then click "Password and 2FA" under the Security section; it will direct you to the [Security Settings page](#security-settings-page). Click "Generate Code" under the Two-Factor Authentication section. Scan the QR code with your choice of 2FA authentication app to generate a 6-digit 2FA code. Enter the 2FA code and click "Enable." When enabled, a user will be asked to enter a 2FA code in addition to a password at login. To disable, simply click the "Disable" button which will appear on the [Security Settings page](#security-settings-page) when 2FA is enabled.
