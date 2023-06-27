@@ -26,7 +26,7 @@ Jake Walker - [jakeswalker](https://github.com/jakeswalker)
 
 ### Landing Page
 
-Landing page that provides a brief introduction to MoneyManager. Users can log in, sign up, or go to About Us page.
+A landing page that provides a brief introduction to MoneyManager. Users can sign-up, sign-in, or go to the About Us page.
 
 <p align="center">
  <img width="75%" alt="landing-page" src="https://github.com/3J-A/MoneyManager/assets/122703805/7ebfeb0d-c8e0-459c-a8a9-96830ac8893b">
@@ -34,11 +34,15 @@ Landing page that provides a brief introduction to MoneyManager. Users can log i
 
 ### Sign-Up Page
 
+A sign-up page where users can create an account with MoneyManager. Users with an account can set a profile name, add budgets, and add expenses.
+
 <p align="center">
  <img width="75%" alt="sign-up-page" src="https://github.com/3J-A/MoneyManager/assets/122703805/eb07b30d-2f9d-47a0-9fb0-38eadc68e26c">
 </p>
 
 ### Sign-In Page
+
+A sign-in page where users can log in to set a profile name, add budgets, and add expenses.
 
 <p align="center">
  <img width="75%" alt="sign-in-page" src="https://github.com/3J-A/MoneyManager/assets/122703805/baf455ad-c3f4-4cdb-914f-9443294685b7">
@@ -46,11 +50,15 @@ Landing page that provides a brief introduction to MoneyManager. Users can log i
 
 ### User Home Page
 
+A user home page that gives an overview of their monthly budget and expenses.
+
 <p align="center">
  <img width="75%" alt="user-home-page" src="https://github.com/3J-A/MoneyManager/assets/122703805/c2c2c185-cb92-49f7-ab16-8c0edf88f45d">
 </p>
 
 ### Budget Page
+
+A budget page where users can add monthly budgets by categories.
 
 <p align="center">
  <img width="75%" alt="budget-page" src="https://github.com/3J-A/MoneyManager/assets/122703805/0a23b4ef-d34b-4fdd-981e-323b717eb85a">
@@ -58,11 +66,16 @@ Landing page that provides a brief introduction to MoneyManager. Users can log i
 
 ### Expenses Page
 
+An expenses page where users can add expenses by categories.
+
 <p align="center">
  <img width="75%" alt="expenses-page" src="https://github.com/3J-A/MoneyManager/assets/122703805/c7f227ec-e679-475a-b0f1-84b18c32e99c">
 </p>
 
 ### Security Settings Page
+
+A security settings page where users can change their password or enable/disable two-factor authentication.
+
 <p align="center">
  <img width="75%" alt="security-settings-page" src="https://github.com/3J-A/MoneyManager/assets/122703805/1d8844ab-c386-4e58-bdd6-e9fe26eb4ae0">
 </p>
