@@ -23,3 +23,25 @@ Audrey Soares - [audreysoares](https://github.com/audreysoares)
 Jake Walker - [jakeswalker](https://github.com/jakeswalker)
 
 ## User Guide
+
+### Landing Page
+
+Landing page that provides a brief introduction to MoneyManager. Users can log in, sign up, or go to About Us page.
+
+<p align="center">
+ <img width="75%" alt="MoneyManager" src="https://github.com/3J-A/MoneyManager/assets/122703805/ffd1ac1e-399c-4c0e-9aaa-9ac9da7045bb">
+</p>
+
+### Sign-Up Page
+
+### Sign-In Page
+
+### User Home Page
+
+### Budget Page
+
+### Expenses Page
+
+### Security Settings Page
+
+
