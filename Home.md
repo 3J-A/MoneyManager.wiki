@@ -48,6 +48,12 @@ A sign-in page where users can log in to set a profile name, add budgets, and ad
  <img width="75%" alt="sign-in-page" src="https://github.com/3J-A/MoneyManager/assets/122703805/baf455ad-c3f4-4cdb-914f-9443294685b7">
 </p>
 
+Users with two-factor authentication (2FA) enabled are redirected to the verification page to enter their 2FA code.
+
+<p align="center">
+ <img width="75%" alt="verify-page" src="https://github.com/3J-A/MoneyManager/assets/122703805/4f1b9cd5-af30-4d44-8512-b1318c6a8139">
+</p>
+
 ### User Home Page
 
 A user home page that gives an overview of their monthly budget and expenses.
