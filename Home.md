@@ -2,7 +2,7 @@
 
 ### MoneyManager
 
-<img width="1440" alt="MoneyManager" src="https://github.com/3J-A/MoneyManager/assets/122703805/ffd1ac1e-399c-4c0e-9aaa-9ac9da7045bb">
+<img width="100%" alt="MoneyManager" src="https://github.com/3J-A/MoneyManager/assets/122703805/ffd1ac1e-399c-4c0e-9aaa-9ac9da7045bb">
 
 Money Manager is a web application that aids users in budgeting and financing their wallets. A personal budget tracker where you can manage and track your spendings and savings. This application takes in your monthly income and computes any expenses, bills, and subscriptions you may have to see how much you have left over. From there on, you may accumulate them into savings or pay off any loans or debt.
 
@@ -29,12 +29,20 @@ Jake Walker - [jakeswalker](https://github.com/jakeswalker)
 Landing page that provides a brief introduction to MoneyManager. Users can log in, sign up, or go to About Us page.
 
 <p align="center">
- <img width="75%" alt="MoneyManager" src="https://github.com/3J-A/MoneyManager/assets/122703805/ffd1ac1e-399c-4c0e-9aaa-9ac9da7045bb">
+ <img width="75%" alt="landing-page" src="https://github.com/3J-A/MoneyManager/assets/122703805/7ebfeb0d-c8e0-459c-a8a9-96830ac8893b">
 </p>
 
 ### Sign-Up Page
 
+<p align="center">
+ <img width="75%" alt="sign-up-page" src="https://github.com/3J-A/MoneyManager/assets/122703805/eb07b30d-2f9d-47a0-9fb0-38eadc68e26c">
+</p>
+
 ### Sign-In Page
+
+<p align="center">
+ <img width="75%" alt="sign-in-page" src="https://github.com/3J-A/MoneyManager/assets/122703805/baf455ad-c3f4-4cdb-914f-9443294685b7">
+</p>
 
 ### User Home Page
 
