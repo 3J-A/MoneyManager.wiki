@@ -67,7 +67,7 @@ A user home page that gives an overview of their monthly budget and expenses.
 A budget page where users can add monthly budgets by categories.
 
 <p align="center">
- <img width="75%" alt="budget-page" src="https://github.com/3J-A/MoneyManager/assets/122703805/0a23b4ef-d34b-4fdd-981e-323b717eb85a">
+ <img width="75%" alt="budget-page" src="https://github.com/3J-A/MoneyManager/blob/main/wiki_images/Screenshot%202023-06-27%20at%202.30.43%20AM.png">
 </p>
 
 ### Expenses Page
@@ -75,7 +75,7 @@ A budget page where users can add monthly budgets by categories.
 An expenses page where users can add expenses by categories.
 
 <p align="center">
- <img width="75%" alt="expenses-page" src="https://github.com/3J-A/MoneyManager/assets/122703805/c7f227ec-e679-475a-b0f1-84b18c32e99c">
+ <img width="75%" alt="expenses-page" src="https://github.com/3J-A/MoneyManager/blob/main/wiki_images/Screenshot%202023-06-27%20at%202.30.55%20AM.png">
 </p>
 
 ### Security Settings Page
